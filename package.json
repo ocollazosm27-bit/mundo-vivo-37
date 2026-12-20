@@ -1,17 +1,17 @@
 {
-  "name": "odex-studios",
-  "version": "2.0.1",
+  "name": "mundo-vivo-39-multiplayer",
+  "version": "1.2.0",
   "private": true,
-  "description": "ODEX STUDIOS - chat web profesional conectado a Groq",
+  "description": "Mundo Vivo 3.9 multijugador con guardado persistente (PC y móvil)",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "build": "echo No build step required"
-  },
-  "dependencies": {
-    "express": "4.21.2"
+    "start": "node server.js"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
   }
 }
