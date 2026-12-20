@@ -1,15 +1,17 @@
 {
   "name": "odex-studios",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "private": true,
   "description": "ODEX STUDIOS - chat web profesional conectado a Groq",
+  "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "build": "echo No build step required"
   },
   "dependencies": {
-    "express": "^4.21.2"
+    "express": "4.21.2"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=18.0.0"
   }
 }
